@@ -54,7 +54,7 @@ Language_Translation_Tool/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/captainabhi9/Language-Translation-Tool.git
 ```
 
 ### 2. Navigate to Project Directory
